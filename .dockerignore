@@ -1,0 +1,15 @@
+.gradle/
+.build-outputs/
+.idea/
+app/
+gradle/
+public/
+build/
+*.keystore*
+*.apk
+*.aab
+__pycache__/
+*.py[cod]
+.venv/
+.env
+beu_bot.db*
