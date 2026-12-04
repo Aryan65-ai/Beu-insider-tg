@@ -1,0 +1,6 @@
+{
+  "name": "BEU Insider",
+  "description": "Bihar Engineering University student portal for Notes, PYQs, Notices, and Exam Results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
